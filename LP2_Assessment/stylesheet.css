@@ -1,0 +1,28 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html { -webkit-text-size-adjust: 100%; }
+img, picture, video { display:block; max-width: 100% }
+body { line-height: 1.5; }
+
+ .product_card {
+    width: 15em;
+    height: 15em;
+    background: rgb(255, 255, 255);
+    overflow: hidden;
+    border: 3px solid red;
+
+    border-radius: 12px;
+
+    box-shadow: 0 3px 6px rgba(0,0,0,.5),
+    0 10px 38px rgba(0,0,0,.4);
+}
+
+.product_card:hover,
+.product_card:focus-visible {
+    box-shadow: 0 6px 6px rgba(0,0,0,.5),
+    0 16px 38px rgba(0,0,0,.4);
+    transform: translateY(-5px)
+}
