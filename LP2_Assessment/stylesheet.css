@@ -2,12 +2,14 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    font-family: 'Verdana', sans-serif;
 }
 html { -webkit-text-size-adjust: 100%; }
 img, picture, video { display:block; max-width: 100% }
 body { line-height: 1.5; }
 
 body {
+    background: rgb(236, 232, 227);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -16,12 +18,13 @@ body {
  .product_card {
     max-width: 400px;
     
-    background: rgb(250, 248, 246);
+    background: rgb(250, 247, 245);
     text-align: center;
-    padding: 80px 50px;
+    /*padding: 80px 50px;*/
+    padding: 40px 40px;
 
     overflow: hidden;
-    border: 3px solid rgb(185, 138, 71);
+    /*border: 3px solid rgb(185, 138, 71);*/
 
     border-radius: 12px;
 
@@ -56,4 +59,28 @@ body {
     transform: rotate(-45deg);
     left: -65px;
     top: 8%;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 0;
+    text-decoration: none;
+    
+    color: white;
+    border-radius: 2rem;
+    border: 3px solid rgb(167, 117, 85);
+
+    background-color: white;
+    color: black;
+    
+    margin-top: 1.5rem;
+
+
+    width:8em;
+    
+}
+
+.btn:hover {
+    background-color: rgb(167, 117, 85);
+    color: white;
 }
