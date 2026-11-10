@@ -32,16 +32,6 @@ body {
     margin: 2rem 2rem;
 }
 
-/*
-.product_card:hover,
-.product_card:focus-visible {
-    box-shadow: 0 6px 6px rgba(0,0,0,.5),
-    0 16px 38px rgba(0,0,0,.4);
-    transform: translateY(-5px) scale(1.02);
-}
-
-*/
-
 .product_card:hover,
 .product_card:focus-visible {
     transform: translateY(-5px) scale(1.02);
