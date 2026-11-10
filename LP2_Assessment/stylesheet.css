@@ -15,16 +15,13 @@ body {
 
  .product_card {
     max-width: 400px;
-    width: 15em;
-    height: 15em;
-    background: rgb(255, 255, 255);
-
+    
+    background: rgb(250, 248, 246);
     text-align: center;
-
-    padding: 20px 20px;
+    padding: 80px 50px;
 
     overflow: hidden;
-    border: 3px solid red;
+    border: 3px solid rgb(185, 138, 71);
 
     border-radius: 12px;
 
@@ -32,6 +29,7 @@ body {
     0 10px 38px rgba(0,0,0,.4);
 
     position: relative;
+    margin: 2rem 2rem;
 }
 
 /*
@@ -61,7 +59,8 @@ body {
     width: 200px;
     text-align: center;
     padding: 10px;
-    background:rgb(117, 23, 23);
+    background-image: linear-gradient(90deg, rgb(104, 28, 24), rgb(216, 47, 38));
+    /*background:rgb(141, 44, 38);*/
     color: white;
     position: absolute;
     transform: rotate(-45deg);
