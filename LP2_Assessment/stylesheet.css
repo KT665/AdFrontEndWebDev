@@ -1,3 +1,10 @@
+/*
+image credits:
+cherry preserves  Photo by <a href="https://unsplash.com/@hungry_eyes_dublin?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Barbara Chowaniec</a> on <a href="https://unsplash.com/photos/a-jar-of-jam-sitting-on-top-of-a-wooden-cutting-board-H-k2TvVj3g0?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+ages cheddar Photo by Ines Iachelini: https://www.pexels.com/photo/a-barrel-of-aged-cheese-5472002/
+cherry wine Photo by Kenzhar Sharap: https://www.pexels.com/photo/bottle-of-wine-in-basket-on-table-12815839/
+*/
+
 *, *::before, *::after {
     box-sizing: border-box;
     margin: 0;
@@ -21,18 +28,24 @@ body {
     background: rgb(250, 247, 245);
     text-align: center;
     /*padding: 80px 50px;*/
-    padding: 40px 40px;
+    padding: 20px 40px;
 
     overflow: hidden;
     /*border: 3px solid rgb(185, 138, 71);*/
 
     border-radius: 12px;
 
-    box-shadow: 0 3px 6px rgba(0,0,0,.5),
-    0 10px 38px rgba(0,0,0,.4);
+    box-shadow: 0 3px 6px rgba(128, 95, 73, 0.3),
+    0 5px 10px rgba(0,0,0,.1);
 
     position: relative;
     margin: 2rem 2rem;
+}
+
+.product_card img {
+    width: 100%;
+    height: 15rem;
+    border-radius: 12px;
 }
 
 .product_card:hover,
@@ -61,6 +74,10 @@ body {
     top: 8%;
 }
 
+.price {
+    color:rgb(167, 117, 85)
+}
+
 .btn {
     display: inline-block;
     padding: 10px 0;
@@ -71,10 +88,9 @@ body {
     border: 3px solid rgb(167, 117, 85);
 
     background-color: white;
-    color: black;
+    color: rgb(167, 117, 85);
     
     margin-top: 1.5rem;
-
 
     width:8em;
     
