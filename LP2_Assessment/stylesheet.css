@@ -20,11 +20,15 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
+    /*saviors*/
+    display: flex;
+    flex-wrap: wrap;
 }
 
  .product_card {
     max-width: 400px;
-    
+    width: 20rem;
+    height: 32rem;
     background: rgb(250, 247, 245);
     text-align: center;
     /*padding: 80px 50px;*/
@@ -40,12 +44,23 @@ body {
 
     position: relative;
     margin: 2rem 2rem;
+
+
+    
 }
 
 .product_card img {
     width: 100%;
     height: 15rem;
-    border-radius: 12px;
+    
+    /*preserves aspect ratio, fits image inside*/
+    object-fit: contain;
+
+    /*
+    max-width: 100%;
+    height: auto;
+    */
+    border-radius: 20px;
 }
 
 .product_card:hover,
@@ -63,8 +78,9 @@ body {
 
 .ribbon {
     width: 200px;
-    text-align: center;
     padding: 10px;
+    text-align: center;
+    font-size: 0.875rem;
     background-image: linear-gradient(90deg, rgb(104, 28, 24), rgb(216, 47, 38));
     /*background:rgb(141, 44, 38);*/
     color: white;
@@ -96,7 +112,8 @@ body {
     
 }
 
-.btn:hover {
+.btn:hover,
+.btn:focus-visible {
     background-color: rgb(167, 117, 85);
     color: white;
 }
