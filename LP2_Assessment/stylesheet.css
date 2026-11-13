@@ -5,8 +5,6 @@ ages cheddar Photo by Ines Iachelini: https://www.pexels.com/photo/a-barrel-of-a
 cherry wine Photo by Kenzhar Sharap: https://www.pexels.com/photo/bottle-of-wine-in-basket-on-table-12815839/
 */
 
-/*TODO: word wrap? check vendor prefixes, check color contrast*/
-
 /* Off-screen by default — doesn't affect sighted layout */
 .skip-link {
   position: absolute;
