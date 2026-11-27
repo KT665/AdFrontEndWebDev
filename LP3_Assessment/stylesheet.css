@@ -31,7 +31,21 @@
 }
 
 @keyframes moveRight {
+    0% { transform: translateX(0px); }
+    50% { transform: translateX(70rem); }
+    100% { transform: translateX(0px); }
+}
 
+/*transition for nav*/
+.nav ul li {
+    width: 6rem;
+    margin-bottom: 0.5rem;
+    transition: transform 0.2s ease-out;
+}
+
+.nav ul li:hover,
+.nav ul li:focus-visible {
+    transform: translateX(15px);
 }
 
 
@@ -64,6 +78,8 @@ a:link:active, a:visited:active {
   color: rgb(76, 0, 255);
 }
 
+
+/*btn transition included*/
 .btn {
     display: inline-block;
     padding: 10px 0;
@@ -79,11 +95,15 @@ a:link:active, a:visited:active {
     margin-top: 1.5rem;
     margin-bottom: 1.5rem;
     width:8em;
+
+    transition: transform 0.1s ease-out;
 }
 
 .btn:hover,
 .btn:focus-visible {
     background-color: rgb(221, 191, 57);
+
+    transform: scale(1.1);
 }
 
 .filler-bar {
@@ -93,5 +113,12 @@ a:link:active, a:visited:active {
     padding-top: 0.7rem;
     padding-bottom: 0.7rem;
 
-    text-align:center;
+    /*text-align:center;*/
+}
+
+.filler-bar p {
+    animation-name: moveRight;
+    animation-duration: 20s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: both;
 }
