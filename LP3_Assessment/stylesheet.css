@@ -56,16 +56,29 @@ kayakbg.jpg Photo by Robert Yang: https://www.pexels.com/photo/the-cliff-in-cape
 html { -webkit-text-size-adjust: 100%; }
 img, picture, video { display:block; max-width: 100% }
 
+/*from https://www.youtube.com/watch?v=NwnZU6mWJkk*/
+.overlay {
+    border-image: 
+    linear-gradient(hsla(220, 44%, 47%, 0.3), 
+    hsla(60, 3%, 27%, 0.5))
+    fill 1 ;
+}
 
 .hero {
+    position: relative;
+
     background-image: url('kayakbg.jpg');
     background-repeat: no-repeat;
-    background-position: right top;
-    background-attachment: scroll;
+    background-position: center;
+    
+    background-size: 100%;
+    background-position-y: 70%;
 
+    
+    
     /*background-color: rgb(110, 70, 218);*/
     padding: 1.2rem 1.2rem 1.2rem 1.2rem;
-    color: white;
+    color: rgb(255, 255, 255);
 }
 
 .hero h2 {
@@ -77,14 +90,13 @@ img, picture, video { display:block; max-width: 100% }
     margin-bottom: 1.2rem;
 }
 
-
 a:link, a:visited {
   color: white;
   text-decoration: none;
 }
 
 a:link:active, a:visited:active {
-  color: rgb(76, 0, 255);
+  color: rgb(161, 161, 161);
 }
 
 
@@ -98,7 +110,7 @@ a:link:active, a:visited:active {
     border-radius: 2rem;
     /*border: 3px solid rgb(228, 194, 82);*/
 
-    background-color: rgb(236, 204, 63);
+    background-color: rgb(111, 195, 243);
     color: rgb(0, 0, 0);
     
     margin-top: 1.5rem;
@@ -110,8 +122,7 @@ a:link:active, a:visited:active {
 
 .btn:hover,
 .btn:focus-visible {
-    background-color: rgb(221, 191, 57);
-
+    background-color: rgb(72, 137, 170);
     transform: scale(1.1);
 }
 
@@ -119,7 +130,6 @@ a:link:active, a:visited:active {
     position: relative;
 
     background-color: rgb(98, 186, 230);
-    color: rgb(221, 191, 57);
     font-size: 1.2rem;
     padding-top: 0.7rem;
     padding-bottom: 0.7em;
