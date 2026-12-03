@@ -1,0 +1,73 @@
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/*keyframes*/
+
+/* Off-screen by default — doesn't affect sighted layout */
+.skip-link {
+  position: absolute;
+  top: -60px;
+  left: 0;
+  background: #2b2118;
+  color: #ccc;
+  padding: 0.75rem 1.25rem;
+}
+
+/* Slides into view the instant it receives keyboard focus */
+.skip-link:focus {
+  top: 0;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Verdana', sans-serif;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+img, picture, video { display:block; max-width: 100% }
+body { line-height: 1.5; }
+
+.hero {
+    /*not needed? position: relative;*/ 
+    height: 10rem;
+    background-color: rgb(110, 70, 218);
+    padding: 1.2rem 1.2rem 1.2rem 1.2rem;
+    color: rgb(255, 255, 255);
+}
+
+
+
+.product_card {
+    max-width: 400px;
+    width: 20rem;
+    height: 32rem;
+    background: rgb(250, 247, 245);
+    text-align: center;
+
+    padding: 20px 40px;
+
+    overflow: hidden; /*for ribbon*/
+
+    border-radius: 12px;
+
+    box-shadow: 0 3px 6px rgba(128, 95, 73, 0.3),
+    0 5px 10px rgba(0,0,0,.1);
+
+    position: relative;
+    margin: 2rem 2rem;
+}
+
+footer {
+  background-color: black;
+}
