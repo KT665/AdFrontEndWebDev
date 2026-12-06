@@ -6,6 +6,8 @@ photographer3.jpg Photo by Masood Aslami: https://www.pexels.com/photo/a-man-in-
 creepysanta.jpg Photo by Bonaventure  Fernandez: https://www.pexels.com/photo/person-in-santa-claus-costume-6283621/
 flowers.jpg Photo by Chuot  Anhls from Pexels: https://www.pexels.com/photo/serene-portrait-of-woman-with-floral-bouquet-in-lush-garden-38526998/
 marriage.jpg Photo by Ekam Juneja: https://www.pexels.com/photo/romantic-wedding-couple-at-sunset-outdoors-39988482/
+
+christmasbg.jpg Photo by <a href="https://unsplash.com/@rpnickson?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Roberto Nickson</a> on <a href="https://unsplash.com/photos/christmas-village-wallpaper-5PQn41LFsQk?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
 */
 
 
@@ -50,8 +52,9 @@ body { line-height: 1.5; }
 
 .hero {
     /*not needed? position: relative;*/ 
-    height: 10rem;
-    background-color: rgb(110, 70, 218);
+    height: 25rem;
+    background-color: rgb(85, 137, 172);
+    background-image: url(christmasbg.jpg);
     padding: 1.2rem 1.2rem 1.2rem 1.2rem;
     color: rgb(255, 255, 255);
 }
@@ -103,7 +106,7 @@ main {
 .product_card {
     max-width: 400px;
     width: 20rem;
-    height: 32rem;
+    height: 38rem;
     background: rgb(250, 247, 245);
     text-align: center;
 
@@ -120,6 +123,27 @@ main {
     margin: 2rem 2rem;
 }
 
+.btn {
+  width: 8rem;
+  margin-top:1.5rem;
+  display: inline-block;
+  padding: 5px 10px 5px 10px;
+  text-decoration: none;
+
+  color: white;
+  border-radius: 100px;
+  border: 3px solid rgb(57, 76, 88);
+
+  background-color: rgb(152, 203, 236);
+  color: rgb(57, 76, 88);
+}
+
+.btn:hover,
+.btn:focus-visible {
+    background-color: rgb(122, 163, 190);
+    color: white;
+}
+
 .ribbon-wrap {
   width: 150px;
   height: 150px;
@@ -131,9 +155,10 @@ main {
 .ribbon {
   width: 200px;
   padding: 10px;
-  background-color: rgb(224, 175, 119);
+  background-color: rgb(163, 208, 238);
   position: absolute;
   top: 20px;
+  box-shadow: 0 2px 6px rgba(99, 73, 73, 0.3);
 }
 
 footer {
