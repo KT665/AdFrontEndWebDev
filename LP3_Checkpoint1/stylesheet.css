@@ -80,9 +80,10 @@ body { line-height: 1.5; }
 }
 
 .hero img {
-  width: 5%;
+  width: 5rem;
   float:right;
   animation: jingle 2s ease-in-out infinite;
+  
 }
 
 nav a[aria-current="page"] {
@@ -111,7 +112,7 @@ nav a:hover {
   color: rgb(170, 186, 201);
   
 }
-
+/*transition and transform*/
 nav li {
   transition: transform 0.1s ease-out;
 }
@@ -123,6 +124,7 @@ nav li:focus-within {
   transform: scale(1.1);
 }
 
+/*includes color transition and transform*/
 .service-btn {
   display: inline-block;
   background-color: rgb(152, 203, 236);
@@ -133,12 +135,17 @@ nav li:focus-within {
   padding: 0.75rem 1.5rem;
   border-radius: 6px;
   text-decoration: none;
+
+  transition: border-color 0.3s ease-out, transform 0.3 ease-out;
 }
 
 .service-btn:hover,
-.service-btn:focus-visible {
+.service-btn:focus-visible,
+.service-btn:focus-within {
     background-color: rgb(122, 163, 190);
     color: white;
+    border-color: white;
+    transform: scale(0.95);
 }
 
 .photo_card_group {
@@ -182,7 +189,7 @@ main {
     display: flex;
     flex-wrap: wrap;
 }
-
+/*includes transition and transform*/
 .product_card {
     max-width: 400px;
     width: 20rem;
@@ -206,7 +213,8 @@ main {
 }
 
 .product_card:hover,
-.product_card:focus-within {
+.product_card:focus-within,
+.product_card:focus-visible {
     transform: translateY(-5px) scale(1.02);
 }
 
@@ -226,7 +234,8 @@ main {
 }
 
 .btn:hover,
-.btn:focus-visible {
+.btn:focus-visible,
+.btn:focus-within {
     background-color: rgb(122, 163, 190);
     color: white;
 }
