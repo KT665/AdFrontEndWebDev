@@ -166,6 +166,13 @@ main {
 
     position: relative;
     margin: 2rem 2rem;
+
+    transition: transform 0.10s ease-out;
+}
+
+.product_card:hover,
+.product_card:focus-within {
+    transform: translateY(-5px) scale(1.02);
 }
 
 .btn {
