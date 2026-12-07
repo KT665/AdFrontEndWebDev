@@ -67,7 +67,7 @@ body { line-height: 1.5; }
 
 .hero {
     /*not needed? position: relative;*/ 
-    height: 25rem;
+    
     background-color: rgb(85, 137, 172);
     background-image: url(christmasbg.jpg);
     background-repeat: no-repeat;
@@ -77,13 +77,50 @@ body { line-height: 1.5; }
 
     padding: 1.2rem 1.2rem 1.2rem 1.2rem;
     color: rgb(255, 255, 255);
-    overflow: hidden;
 }
 
 .hero img {
   width: 5%;
   float:right;
   animation: jingle 2s ease-in-out infinite;
+}
+
+nav a[aria-current="page"] {
+  font-weight: 700;
+  border-bottom: 3px solid white;
+}
+
+/*sits items horizontally*/
+nav ul {
+  margin-top: 20px;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+/*visual styling for links*/
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  
+}
+
+nav a:hover {
+  color: rgb(170, 186, 201);
+  
+}
+
+nav li {
+  transition: transform 0.1s ease-out;
+}
+
+nav li:hover,
+nav li:focus-visible,
+nav li:focus-within {
+    transform: translateX(15px);
+  transform: scale(1.1);
 }
 
 .service-btn {
@@ -123,8 +160,6 @@ body { line-height: 1.5; }
     /*padding: 20px 40px;*/
 
     overflow: hidden; /*for ribbon*/
-
-    /*border-radius: 12px;*/
 
     box-shadow: 0 3px 6px rgba(128, 95, 73, 0.3),
     0 5px 10px rgba(0,0,0,.1);
