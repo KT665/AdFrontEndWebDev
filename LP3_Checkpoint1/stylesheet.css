@@ -50,13 +50,44 @@ html { -webkit-text-size-adjust: 100%; }
 img, picture, video { display:block; max-width: 100% }
 body { line-height: 1.5; }
 
+.overlay {
+  border-image:
+  linear-gradient(hsla(220, 99%, 33%, 0.6), 
+    hsla(191, 21%, 47%, 0.7))
+  fill 1;
+}
+
 .hero {
     /*not needed? position: relative;*/ 
     height: 25rem;
     background-color: rgb(85, 137, 172);
     background-image: url(christmasbg.jpg);
+    background-repeat: no-repeat;
+    /*background-position: center;*/
+    background-size: 100%;
+    background-position-y: 70%;
+
     padding: 1.2rem 1.2rem 1.2rem 1.2rem;
     color: rgb(255, 255, 255);
+    overflow: hidden;
+}
+
+.service-btn {
+  display: inline-block;
+  background-color: rgb(152, 203, 236);
+  color: rgb(57, 76, 88);
+  border: 3px solid rgb(57, 76, 88);
+
+  margin-top:1.5rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.service-btn:hover,
+.service-btn:focus-visible {
+    background-color: rgb(122, 163, 190);
+    color: white;
 }
 
 .photo_card_group {
