@@ -58,10 +58,13 @@ html { -webkit-text-size-adjust: 100%; }
 img, picture, video { display:block; max-width: 100% }
 body { line-height: 1.5; }
 
+/*linear gradient for overlay*/
 .overlay {
   border-image:
-  linear-gradient(hsla(220, 99%, 33%, 0.6), 
-    hsla(191, 21%, 47%, 0.7))
+  linear-gradient(
+    hsla(220, 100%, 8%, 0.6),
+   hsla(220, 33%, 28%, 0.6),
+    hsla(191, 32%, 29%, 0.7))
   fill 1;
 }
 
@@ -136,7 +139,7 @@ nav li:focus-within {
   border-radius: 6px;
   text-decoration: none;
 
-  transition: border-color 0.3s ease-out, transform 0.3 ease-out;
+  transition: border-color 0.3s ease-out;
 }
 
 .service-btn:hover,
@@ -145,7 +148,7 @@ nav li:focus-within {
     background-color: rgb(122, 163, 190);
     color: white;
     border-color: white;
-    transform: scale(0.95);
+    transform: scale(1.02);
 }
 
 .photo_card_group {
@@ -175,11 +178,18 @@ nav li:focus-within {
     margin: 2rem 2rem;
 }
  
+/*transition and transform creates a zoom in effect*/
 .photo_card img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: right;
+
+  transition: transform 0.3s ease-out;
+}
+
+.photo_card img:hover {
+  transform: scale(1.1)
 }
 
 main {
@@ -254,9 +264,13 @@ main {
   background-color: rgb(163, 208, 238);
   position: absolute;
   top: 20px;
-  box-shadow: 0 2px 6px rgba(99, 73, 73, 0.3);
+  box-shadow: 0 2px 6px rgb(75, 86, 94);
 }
 
 footer {
-  background-color: black;
+  padding: 1rem;
+
+  text-align: center;
+  color: white;
+  background-color: rgb(26, 34, 39);
 }
