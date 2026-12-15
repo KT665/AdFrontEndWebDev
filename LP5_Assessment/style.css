@@ -12,6 +12,25 @@ cherry preserves  Photo by <a href="https://unsplash.com/@hungry_eyes_dublin?utm
 
 */
 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (min-width: 600px) {
+
+}
+
+@media (min-width: 1024px) {
+  
+}
 
 body {
   margin: 0;
@@ -96,7 +115,6 @@ body {
 /* Fixed pixel width on content images — will overflow at small
    viewport widths instead of scaling down. */
 .feature-img {
-  width: 600px;
   border-radius: 6px;
   margin-top: 8px;
 }
@@ -129,8 +147,3 @@ body {
   font-size: 14px;
 }
 
-img {
-  max-width: 100%;
-  height: auto;
-  display: block;
-}
