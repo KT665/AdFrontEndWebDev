@@ -12,6 +12,18 @@ cherry preserves  Photo by <a href="https://unsplash.com/@hungry_eyes_dublin?utm
 
 */
 
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+
 * {
   margin: 0;
   padding: 0;
@@ -24,8 +36,6 @@ img {
   display: block;
 }
 
-
-
 body {
   margin: 0;
   font-family: 'Segoe UI', Arial, sans-serif;
@@ -33,7 +43,6 @@ body {
   background: #faf6ef;
 }
 
-/* Fixed pixel width — does not adapt to any screen size. */
 .page {
   margin: 0 auto;
   background: #fff;
@@ -46,15 +55,17 @@ body {
   text-align: center;
 }
 
+
 .logo {
-  /* Fixed pixel width on an image — will overflow on small screens. */
-  width: 120px;
+    width: 120px;
 }
+
 
 /*clamp font for header h1*/
 .site-header h1 {
   /*font-size: 36px;*/
   font-size: clamp(1.5rem, 4vw, 3.5rem);
+  overflow-wrap: anywhere;
   margin: 8px 0 4px;
 }
 
@@ -121,9 +132,7 @@ body {
 /* Fixed pixel width on content images — will overflow at small
    viewport widths instead of scaling down. */
 .feature-img {
-  /*100% width made the image take up the whole viewport*/
-  width: 25rem;
-  min-width: 10rem;
+  width: 600px;
   border-radius: 6px;
   margin-top: 8px;
 }
@@ -158,14 +167,13 @@ body {
 
 
 @media (min-width: 600px) {
-  
   .layout {
     flex-direction: row;
   }
 }
 
 @media (min-width: 1024px) {
-     .site-nav {
+  .site-nav {
     flex-direction: row;
   } 
 }
