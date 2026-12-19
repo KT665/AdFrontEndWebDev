@@ -71,6 +71,19 @@ footer {grid-area: footer;}
   text-align: center;
 }
 
+.hero {
+    background-image: 
+    linear-gradient(rgba(225, 131, 131, 0.5), rgba(89, 22, 22, 0.9)),
+    url('statefairbg.jpg');
+    /*Photo by Najafi Photos: https://www.pexels.com/photo/crowded-street-in-toronto-canada-18292022/*/
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position-y: 70%;
+
+    padding: 1.2rem 1.2rem 1.2rem 1.2rem;
+    color: rgb(255, 255, 255);
+}
+
 
 .logo {
   width: 120px;
@@ -132,7 +145,7 @@ footer {grid-area: footer;}
 }
 
 .feature-img {
-  width: 600px;
+  width: 120px;
   border-radius: 6px;
   margin-top: 8px;
 }
