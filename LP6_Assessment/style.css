@@ -103,7 +103,6 @@ footer {grid-area: footer;}
 }
 
 .site-nav {
-
   background: #591616;
   padding: 12px 24px;
 }
@@ -128,11 +127,36 @@ footer {grid-area: footer;}
   margin-bottom: 16px;
 }
 
+.card-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+    width: 15rem;
+    height: 25rem;
+    background: rgb(250, 247, 245);
+    overflow: hidden;
+
+    box-shadow: 0 3px 6px rgba(128, 95, 73, 0.3),
+    0 5px 10px rgba(0,0,0,.1);
+
+    position: relative;
+    margin: 10px 10px;
+}
+
+.card img {
+  position: relative;
+  text-align: center;
+}
+
 .content-info {
   border: 1px solid #e2d8c8;
   border-radius: 8px;
   padding: 16px;
   margin-bottom: 16px;
+  display: inline-block;
 }
 
 .sidebar {
