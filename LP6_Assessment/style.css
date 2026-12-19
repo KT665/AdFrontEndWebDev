@@ -55,6 +55,7 @@ body {
   'aside'
   'footer';
   min-height: 100vh;
+  grid-template-rows: auto auto 1fr auto auto;
 }
 
 header {grid-area: header;}
@@ -153,5 +154,6 @@ footer {grid-area: footer;}
       'nav nav'
       'aside main'
       'footer footer';
+    grid-template-rows: auto auto 1fr auto;
   }
 }
