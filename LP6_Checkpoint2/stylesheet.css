@@ -65,6 +65,18 @@ nav a[aria-current="page"] {
   border-bottom: 3px solid white;
 }
 
+.boxes {
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+}
+
+.info-box {
+    border: 3px solid black;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
 
 .site-nav {
     padding: 10px 20px;
@@ -101,6 +113,7 @@ nav li {
 }
 
 .sidebar {
+    flex: 0 0 250px;
     background-color: red;
 }
 
@@ -108,16 +121,20 @@ nav li {
     background-color: brown;
     padding: 16px;
 }
-
+@media (min-width: 600px) {
+    .boxes {
+        flex-direction: row;
+    }
+}
 
 /*media query*/
 @media (min-width: 900px) {
     .page {
-        grid-template-columns: 200px 1fr;
+        grid-template-columns: 1fr 200px;
         grid-template-areas:
             'header header'
             'nav nav'
-            'aside main'
+            'main aside'
             'footer footer';
         grid-template-rows: auto auto 1fr auto;
     }
