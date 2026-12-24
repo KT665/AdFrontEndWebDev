@@ -79,6 +79,10 @@ nav a[aria-current="page"] {
 }
 
 .site-nav {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5rem;
     padding: 10px 20px;
 }
 
@@ -122,6 +126,9 @@ nav li {
     padding: 16px;
 }
 @media (min-width: 600px) {
+    .site-nav {
+        flex-direction: row;
+    }
     .boxes {
         flex-direction: row;
     }
