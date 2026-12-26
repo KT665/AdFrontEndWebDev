@@ -125,6 +125,7 @@ nav li {
     background-color: brown;
     padding: 16px;
 }
+
 @media (min-width: 600px) {
     .site-nav {
         flex-direction: row;
