@@ -10,7 +10,6 @@
         scroll-behavior: auto !important;
     }
 }
-/*add font?*/
 
 html { -webkit-text-size-adjust: 100%; }
 img, picture, video { display:block; max-width: 100% }
@@ -26,11 +25,15 @@ body {
   color: #ccc;
   padding: 0.75rem 1.25rem;
 }
+.skip-link:focus {
+  top: 0;
+}
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Verdana', sans-serif;
 }
 
 img {
@@ -74,21 +77,26 @@ footer {grid-area: footer;}
 
 
 .hero {
-    background-color: aqua;
+    background-image: linear-gradient(
+        hsla(220, 100%, 8%, 0.6),
+        hsla(220, 33%, 28%, 0.6),
+        hsla(191, 32%, 29%, 0.7)), 
+        url(images/christmasbg.jpg);
+    background-repeat: repeat-y;
+    background-size: 100%;
+    background-position-y: 70%;
+
     padding: 1.2rem;
+    color: white;
 }
 
-nav a[aria-current="page"] {
-  font-weight: 700;
-  border-bottom: 3px solid white;
-}
+
 
 .boxes {
     display: flex;
     flex-direction: column;
     padding: 24px;
 }
-
 .info-box {
     border: 3px solid black;
     border-radius: 8px;
@@ -103,19 +111,23 @@ nav a[aria-current="page"] {
     gap: 1.5rem;
     padding: 10px 20px;
 }
-
-.site-nav a {
-    text-decoration: none;
+nav a[aria-current="page"] {
+  font-weight: 700;
+  border-bottom: 3px solid white;
 }
-
+.site-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
 nav ul {
+    margin-top: 20px;
     list-style: none;
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: center;
 }
-
 nav li {
     padding: 4px;
 }
@@ -132,19 +144,35 @@ main {
     justify-content: center;
     gap: 1.5rem;
 }
-
 .card {
     flex: 0 1 220px;
-    overflow: hidden;
     box-shadow: 0 3px 6px rgba(128, 95, 73, 0.3),
     0 5px 10px rgba(0,0,0,.1);
+    border-radius: 12px;
     position: relative;
+    overflow: hidden;
     padding: 1.5rem;
+    text-align: center;
+    
 }
 
 .sidebar {
     flex: 0 0 250px;
+    padding: 1rem;
     background-color: red;
+}
+.service-btn {
+  display: inline-block;
+  background-color: rgb(152, 203, 236);
+  color: rgb(57, 76, 88);
+  border: 3px solid rgb(57, 76, 88);
+
+  margin-top:1.5rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+
+  /*add transitions*/
 }
 
 .site-footer {
