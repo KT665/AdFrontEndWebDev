@@ -1,4 +1,6 @@
-
+/*
+hiring.jpg : Image by <a href="https://pixabay.com/users/hellovector-14335710/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=4740315">HelloVector</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=4740315">Pixabay</a>
+*/
 
 @media (prefers-reduced-motion: reduce) {
     *,
@@ -10,6 +12,22 @@
         scroll-behavior: auto !important;
     }
 }
+
+/*updated old keyframe for checkpoint requirement*/
+@keyframes jingle {
+    0% {transform: rotate(15deg);}
+    50% {transform: rotate(-15deg);}
+    100% {transform: rotate(15deg);}
+}
+/*
+@keyframes jingle {
+    0% { transform: rotate(0deg); }
+    25% { transform: rotate(15deg); }
+    50% { transform: rotate(-15deg); }
+    75% { transform: rotate(15deg); }
+    100% { transform: rotate(0deg); }
+}
+*/
 
 html { -webkit-text-size-adjust: 100%; }
 img, picture, video { display:block; max-width: 100% }
@@ -92,6 +110,7 @@ footer {grid-area: footer;}
 .hero img {
   width: 5rem;
   float: right;
+  animation: jingle 1.5s ease infinite; 
 }
 
 .boxes {
@@ -154,7 +173,7 @@ main {
     overflow: hidden;
     padding: 1.5rem;
     text-align: center;
-    transition: transform 130ms ease out;
+    transition: transform 130ms ease-out;
 }
 .card img {
     border-radius: 12px;
