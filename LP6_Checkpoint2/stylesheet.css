@@ -76,7 +76,6 @@ main {grid-area: main;}
 aside {grid-area: aside;}
 footer {grid-area: footer;}
 
-
 .hero {
     background-image: linear-gradient(
         hsla(220, 100%, 8%, 0.6),
@@ -144,6 +143,7 @@ main {
     flex-wrap: wrap;
     justify-content: center;
     gap: 1.5rem;
+    padding-top: 1.5rem;
 }
 .card {
     flex: 0 1 220px;
@@ -154,8 +154,54 @@ main {
     overflow: hidden;
     padding: 1.5rem;
     text-align: center;
-    
+    transition: transform 130ms ease out;
 }
+.card img {
+    border-radius: 12px;
+}
+.card ul li {
+    font-size: 14px;
+}
+.card:hover,
+.card:focus-within,
+.card:focus-visible {
+    transform: translateY(-5px) scale(1.02);
+}
+.btn {
+  width: 8rem;
+  margin-top:1.5rem;
+  display: inline-block;
+  padding: 5px 10px 5px 10px;
+  text-decoration: none;
+
+  color: white;
+  border-radius: 100px;
+  border: 3px solid rgb(57, 76, 88);
+
+  background-color: rgb(152, 203, 236);
+  color: rgb(57, 76, 88);
+}
+.btn:hover,
+.btn:focus-visible,
+.btn:focus-within {
+    background-color: rgb(122, 163, 190);
+    color: white;
+}
+.ribbon-wrap {
+  width: 150px;
+  height: 150px;
+  position: absolute;
+  top: -1px;
+  left: -1px;
+}
+.ribbon {
+  width: 200px;
+  padding: 10px;
+  background-color: rgb(163, 208, 238);
+  position: absolute;
+  top: 20px;
+}
+
 
 .sidebar {
     flex: 0 0 250px;
