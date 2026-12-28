@@ -15,6 +15,7 @@ html { -webkit-text-size-adjust: 100%; }
 img, picture, video { display:block; max-width: 100% }
 body { 
     line-height: 1.5;
+    background: rgb(236, 232, 227);
 }
 
 .skip-link {
@@ -89,8 +90,10 @@ footer {grid-area: footer;}
     padding: 1.2rem;
     color: white;
 }
-
-
+.hero img {
+  width: 5rem;
+  float: right;
+}
 
 .boxes {
     display: flex;
@@ -98,7 +101,10 @@ footer {grid-area: footer;}
     padding: 24px;
 }
 .info-box {
-    border: 3px solid black;
+    margin-left: 10px;
+    margin-right: 10px;
+    box-shadow: 0 3px 6px rgba(128, 95, 73, 0.3),
+    0 5px 10px rgba(0,0,0,.1);
     border-radius: 8px;
     padding: 16px;
     margin-bottom: 16px;
@@ -119,17 +125,12 @@ nav a[aria-current="page"] {
     color: white;
     text-decoration: none;
     font-weight: bold;
+    transition: transform 130ms;
 }
-nav ul {
-    margin-top: 20px;
-    list-style: none;
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-}
-nav li {
-    padding: 4px;
+.site-nav a:hover,
+.site-nav a:focus-visible,
+.site-nav a:focus-within {
+    transform: scale(1.1);
 }
 
 main {
@@ -158,12 +159,14 @@ main {
 
 .sidebar {
     flex: 0 0 250px;
+    border-radius: 8px;
     padding: 1rem;
-    background-color: red;
+    background-color: rgb(152, 203, 236);
+    
 }
 .service-btn {
   display: inline-block;
-  background-color: rgb(152, 203, 236);
+  background-color: rgb(167, 214, 246);
   color: rgb(57, 76, 88);
   border: 3px solid rgb(57, 76, 88);
 
@@ -173,11 +176,22 @@ main {
   text-decoration: none;
 
   /*add transitions*/
+  transition: background-color 130ms, border-color 130ms, transform 130ms;
+}
+.service-btn:hover,
+.service-btn:focus-visible,
+.service-btn:focus-within {
+    background-color: rgb(122, 163, 190);
+    color: white;
+    border-color: white;
+    transform: scale(1.08);
 }
 
 .site-footer {
-    background-color: brown;
-    padding: 16px;
+    padding: 1rem;
+  text-align: center;
+  color: white;
+  background-color: rgb(26, 34, 39);
 }
 
 @media (min-width: 600px) {
