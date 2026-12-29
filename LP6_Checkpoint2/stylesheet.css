@@ -7,9 +7,12 @@ photographer3.jpg Photo by Masood Aslami: https://www.pexels.com/photo/a-man-in-
 creepysanta.jpg Photo by Bonaventure  Fernandez: https://www.pexels.com/photo/person-in-santa-claus-costume-6283621/
 flowers.jpg Photo by Chuot  Anhls from Pexels: https://www.pexels.com/photo/serene-portrait-of-woman-with-floral-bouquet-in-lush-garden-38526998/
 marriage.jpg Photo by Ekam Juneja: https://www.pexels.com/photo/romantic-wedding-couple-at-sunset-outdoors-39988482/
+japansigns.jpg Photo by Sarmat Batagov: https://www.pexels.com/photo/vibrant-nightlife-in-osaka-s-dotonbori-district-34924697/
+japanalley.jpg Photo by sugar jet: https://www.pexels.com/photo/neon-lit-tokyo-street-at-night-with-bicycles-39502224/
+japanstreet.jpg Photo by sugar jet: Photo by Grace L.: https://www.pexels.com/photo/vibrant-street-scene-in-japanese-shopping-district-33315250/
 
 christmasbg.jpg Photo by <a href="https://unsplash.com/@rpnickson?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Roberto Nickson</a> on <a href="https://unsplash.com/photos/christmas-village-wallpaper-5PQn41LFsQk?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
-christmasbell.pngImage by <a href="https://pixabay.com/users/creativecanvasdesign-45016655/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=10594773">Creative Canvas</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=10594773">Pixabay</a>
+christmasbell.png Image by <a href="https://pixabay.com/users/creativecanvasdesign-45016655/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=10594773">Creative Canvas</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=10594773">Pixabay</a>
 
 */
 
@@ -130,6 +133,7 @@ footer {grid-area: footer;}
     margin-bottom: 16px;
 }
 
+/*nav*/
 .site-nav {
     display: flex;
     flex-direction: column;
@@ -223,7 +227,33 @@ main {
   top: 20px;
 }
 
+/*cards gallery*/
+.gallery-group {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    padding-top: 1.5rem;
+}
+.gallery-card {
+    flex: 0 1 300px;
+    box-shadow: 0 3px 6px rgba(128, 95, 73, 0.3),
+    0 5px 10px rgba(0,0,0,.1);
+    position: relative;
+    overflow: hidden; /*helps create a zoom effect*/
+}
+.gallery-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease-out;
+}
+.gallery-card img:hover {
+    transform: scale(1.1);
+}
 
+/*sidebar*/
 .sidebar {
     flex: 0 0 250px;
     border-radius: 8px;
