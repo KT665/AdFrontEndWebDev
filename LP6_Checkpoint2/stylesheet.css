@@ -1,5 +1,16 @@
 /*
 hiring.jpg : Image by <a href="https://pixabay.com/users/hellovector-14335710/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=4740315">HelloVector</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=4740315">Pixabay</a>
+photographer1.jpg Photo by Sóc Năng Động: https://www.pexels.com/photo/photographer-capturing-moments-with-dslr-camera-32529378/
+photographer2.jpg Photo by Natali  Colver: https://www.pexels.com/photo/photography-enthusiast-with-camera-on-wooden-stool-41010941/
+photographer3.jpg Photo by Masood Aslami: https://www.pexels.com/photo/a-man-in-a-black-sweater-using-a-camera-14063947/
+
+creepysanta.jpg Photo by Bonaventure  Fernandez: https://www.pexels.com/photo/person-in-santa-claus-costume-6283621/
+flowers.jpg Photo by Chuot  Anhls from Pexels: https://www.pexels.com/photo/serene-portrait-of-woman-with-floral-bouquet-in-lush-garden-38526998/
+marriage.jpg Photo by Ekam Juneja: https://www.pexels.com/photo/romantic-wedding-couple-at-sunset-outdoors-39988482/
+
+christmasbg.jpg Photo by <a href="https://unsplash.com/@rpnickson?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Roberto Nickson</a> on <a href="https://unsplash.com/photos/christmas-village-wallpaper-5PQn41LFsQk?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
+christmasbell.pngImage by <a href="https://pixabay.com/users/creativecanvasdesign-45016655/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=10594773">Creative Canvas</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=10594773">Pixabay</a>
+
 */
 
 @media (prefers-reduced-motion: reduce) {
@@ -19,15 +30,6 @@ hiring.jpg : Image by <a href="https://pixabay.com/users/hellovector-14335710/?u
     50% {transform: rotate(-15deg);}
     100% {transform: rotate(15deg);}
 }
-/*
-@keyframes jingle {
-    0% { transform: rotate(0deg); }
-    25% { transform: rotate(15deg); }
-    50% { transform: rotate(-15deg); }
-    75% { transform: rotate(15deg); }
-    100% { transform: rotate(0deg); }
-}
-*/
 
 html { -webkit-text-size-adjust: 100%; }
 img, picture, video { display:block; max-width: 100% }
