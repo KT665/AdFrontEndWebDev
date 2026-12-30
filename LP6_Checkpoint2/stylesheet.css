@@ -15,6 +15,12 @@ christmasbg.jpg Photo by <a href="https://unsplash.com/@rpnickson?utm_source=uns
 christmasbell.png Image by <a href="https://pixabay.com/users/creativecanvasdesign-45016655/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=10594773">Creative Canvas</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=10594773">Pixabay</a>
 
 */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid rgb(21, 239, 46);
+    outline-offset: 2px;
+}
 
 @media (prefers-reduced-motion: reduce) {
     *,
@@ -27,11 +33,16 @@ christmasbell.png Image by <a href="https://pixabay.com/users/creativecanvasdesi
     }
 }
 
-/*updated old keyframe for checkpoint requirement*/
+/*updated old keyframe for checkpoint requirement
 @keyframes jingle {
     0% {transform: rotate(15deg);}
     50% {transform: rotate(-15deg);}
     100% {transform: rotate(15deg);}
+}
+*/
+@keyframes jingle {
+    0% {transform: rotate(15deg);}
+    100% {transform: rotate(-15deg);}
 }
 
 html { -webkit-text-size-adjust: 100%; }
@@ -112,10 +123,11 @@ footer {grid-area: footer;}
     padding: 1.2rem;
     color: white;
 }
-.hero img {
+.hero img { /*key frame animation*/
   width: 5rem;
   float: right;
-  animation: jingle 1.5s ease infinite; 
+  animation: jingle 1.5s ease-out 5 alternate;
+  animation-fill-mode: both; /*animation fill both requirement*/
 }
 
 .boxes {
@@ -149,7 +161,7 @@ nav a[aria-current="page"] {
     color: white;
     text-decoration: none;
     font-weight: bold;
-    transition: transform 130ms;
+    transition: transform 150ms;
 }
 .site-nav a:hover,
 .site-nav a:focus-visible,
@@ -179,7 +191,7 @@ main {
     overflow: hidden;
     padding: 1.5rem;
     text-align: center;
-    transition: transform 130ms ease-out;
+    transition: transform 150ms ease-out;
 }
 .card img {
     border-radius: 12px;
@@ -247,10 +259,13 @@ main {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: transform 0.3s ease-out;
+
+    filter: blur(0.7px); /*css filter makes a focus+zoom in effect*/
+    transition: transform 150ms ease-out, filter 150ms ease-out;
 }
 .gallery-card img:hover {
     transform: scale(1.1);
+    filter: blur(0px);
 }
 
 /*sidebar*/
@@ -273,7 +288,7 @@ main {
   text-decoration: none;
 
   /*add transitions*/
-  transition: background-color 130ms, border-color 130ms, transform 130ms;
+  transition: background-color 150ms, border-color 150ms, transform 150ms;
 }
 .service-btn:hover,
 .service-btn:focus-visible,
@@ -290,6 +305,17 @@ main {
   color: white;
   background-color: rgb(26, 34, 39);
 }
+
+/*
+@media (min-width: 600px) {
+    .site-nav {
+        flex-direction: row;
+    }
+    .boxes {
+        flex-direction: row;
+    }
+}
+*/
 
 @media (min-width: 600px) {
     .site-nav {
